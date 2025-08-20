@@ -1,4 +1,4 @@
-# 🚦 Street Dash (OpenGL Game)
+# 🚦 Street Dash(OpenGL Game)
 
 A simple **2D Frogger-style crossing game** built using **C++ and OpenGL (GLUT)**.  
 The player controls a **robot** that must safely cross busy streets filled with moving cars.  
